@@ -1,0 +1,2 @@
+# Скопируйте в local.properties (файл создаёт Android Studio автоматически).
+sdk.dir=C\:\\Path\\To\\Android\\Sdk

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовые -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Тёмная палитра: Telegram-style dark -->
+    <color name="lime_primary">#7CB342</color>
+    <color name="lime_primary_dark">#558B2F</color>
+    <color name="lime_primary_light">#2B5229</color>
+    <color name="lime_accent">#9CCC65</color>
+    <color name="lime_dark">#DCEDC8</color>
+    <color name="lime_light_bg">#0F0F0F</color>
+    <color name="lime_button">#7CB342</color>
+    <color name="lime_on_primary">#FFFFFF</color>
+
+    <!-- Message bubbles dark -->
+    <color name="message_sent_bg">#2B5229</color>
+    <color name="message_received_bg">#1C1C1D</color>
+    <color name="message_text_primary">#FFFFFF</color>
+    <color name="message_text_secondary">#AAAAAA</color>
+    <color name="message_link_text">#64B5F6</color>
+    
+    <!-- Chat list dark -->
+    <color name="chat_list_bg">#0F0F0F</color>
+    <color name="chat_item_ripple">#1C1C1C</color>
+    <color name="chat_name_text">#FFFFFF</color>
+    <color name="chat_last_msg_text">#AAAAAA</color>
+    <color name="chat_time_text">#666666</color>
+    <color name="chat_badge_bg">#7CB342</color>
+    <color name="chat_badge_text">#FFFFFF</color>
+
+    <!-- Header/toolbar dark -->
+    <color name="header_bg">#1C1C1D</color>
+    <color name="header_text">#FFFFFF</color>
+
+    <!-- Dark surfaces -->
+    <color name="dark_bg">#0F0F0F</color>
+    <color name="dark_surface">#1C1C1D</color>
+</resources>
+

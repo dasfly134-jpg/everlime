@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "38417405770",
+    "firebase_url": "https://dasgame-00ff8863-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "dasgame-00ff8863",
+    "storage_bucket": "dasgame-00ff8863.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38417405770:android:3c94ce38264281af0813b3",
+        "android_client_info": {
+          "package_name": "everlimetests.ru"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "38417405770-3ai4sq3p81l7a128ri0c66ob8ms10fta.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "everlimetests.ru",
+            "certificate_hash": "07844a37a465bdd1ff876f7da51c72f496c4aa42"
+          }
+        },
+        {
+          "client_id": "38417405770-sb7b6642llqr6cp79vh08ii4b0mcftmo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGfz_oXZT1KNRiejS-sbIMsiI35ZwFx4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "38417405770-sb7b6642llqr6cp79vh08ii4b0mcftmo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

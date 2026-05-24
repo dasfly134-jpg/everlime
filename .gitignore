@@ -1,0 +1,29 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+app/build/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+
+local.properties
+.idea/
+.DS_Store
+
+# Локальные секреты (не в git)
+config/private.properties
+gradle.properties.local
+**/serviceAccountKey.json
+**/*-firebase-adminsdk-*.json
+
+# Proxy на VPS
+proxy-backend/node_modules/
+proxy-backend/.env
+proxy-backend/.env.*
+!proxy-backend/.env.example
+proxy-backend/*.log
+
+supabase/.temp/

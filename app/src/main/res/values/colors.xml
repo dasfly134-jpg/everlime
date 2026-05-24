@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Telegram-style Lime palette -->
+    <color name="lime_primary">#75BF3B</color>
+    <color name="lime_primary_dark">#4E8F2C</color>
+    <color name="lime_primary_light">#D0E8B5</color>
+    <color name="lime_accent">#C0D834</color>
+    <color name="lime_dark">#558B2F</color>
+    <color name="lime_light_bg">#F5FAF0</color>
+    <color name="lime_button">#69AF35</color>
+    <color name="lime_on_primary">#212121</color>
+
+    <color name="accent_ocean_primary">#0891B2</color>
+    <color name="accent_ocean_primary_dark">#0E7490</color>
+    <color name="accent_ocean_primary_light">#A5F3FC</color>
+    <color name="accent_ocean_accent">#22D3EE</color>
+    <color name="accent_ocean_bg">#F0FDFA</color>
+
+    <color name="accent_sunset_primary">#EA580C</color>
+    <color name="accent_sunset_primary_dark">#C2410C</color>
+    <color name="accent_sunset_primary_light">#FED7AA</color>
+    <color name="accent_sunset_accent">#FB923C</color>
+    <color name="accent_sunset_bg">#FFF7ED</color>
+
+    <color name="accent_violet_primary">#7C3AED</color>
+    <color name="accent_violet_primary_dark">#6D28D9</color>
+    <color name="accent_violet_primary_light">#DDD6FE</color>
+    <color name="accent_violet_accent">#A78BFA</color>
+    <color name="accent_violet_bg">#F5F3FF</color>
+
+    <color name="accent_rose_primary">#E11D48</color>
+    <color name="accent_rose_primary_dark">#BE123C</color>
+    <color name="accent_rose_primary_light">#FECDD3</color>
+    <color name="accent_rose_accent">#FB7185</color>
+    <color name="accent_rose_bg">#FFF1F2</color>
+
+    <!-- Voice message colors (Telegram-style purple gradient) -->
+    <color name="voice_message_bg_start">#8B5CF6</color>
+    <color name="voice_message_bg_end">#7C3AED</color>
+    <color name="voice_waveform">#A78BFA</color>
+    <color name="voice_waveform_active">#FFFFFF</color>
+    <color name="voice_play_button">#FFFFFF</color>
+    <color name="voice_time_text">#FFFFFF</color>
+    
+    <!-- Message bubbles (Telegram-like) -->
+    <color name="message_sent_bg">#E1F4D0</color>
+    <color name="message_received_bg">#F9FFF2</color>
+    <color name="message_text_primary">#000000</color>
+    <color name="message_text_secondary">#707579</color>
+    <color name="message_link_text">#2481CC</color>
+    
+    <!-- Chat list -->
+    <color name="chat_list_bg">#F5FAF0</color>
+    <color name="chat_item_ripple">#E1EED4</color>
+    <color name="chat_name_text">#212121</color>
+    <color name="chat_last_msg_text">#707579</color>
+    <color name="chat_time_text">#A0A0A0</color>
+    <color name="chat_badge_bg">#8BC34A</color>
+    <color name="chat_badge_text">#FFFFFF</color>
+
+    <!-- Header/toolbar -->
+    <color name="header_bg">#5BAF3F</color>
+    <color name="header_text">#FFFFFF</color>
+
+    <!-- Dark mode -->
+    <color name="dark_bg">#0F0F0F</color>
+    <color name="dark_surface">#1C1C1D</color>
+    <color name="dark_message_sent">#2B5229</color>
+    <color name="dark_message_received">#1C1C1D</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#AAAAAA</color>
+</resources>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_call_screen_gradient">
+
+    <!-- Remote video -->
+    <org.webrtc.SurfaceViewRenderer
+        android:id="@+id/remote_renderer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <!-- Local video preview + flip button -->
+    <FrameLayout
+        android:layout_width="130dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="16dp"
+        android:visibility="gone"
+        android:id="@+id/local_preview_container">
+
+        <org.webrtc.SurfaceViewRenderer
+            android:id="@+id/local_renderer"
+            android:layout_width="130dp"
+            android:layout_height="174dp"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/btn_camera_flip"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_call_action_button"
+            android:src="@drawable/ic_camera_flip"
+            android:contentDescription="@string/camera_flip"
+            android:padding="8dp"
+            android:scaleType="centerInside" />
+    </FrameLayout>
+
+    <!-- Overlay: green header + controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Зелёный header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_call_header"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:paddingTop="20dp">
+
+            <TextView
+                android:id="@+id/call_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="EverLime Support" />
+
+            <TextView
+                android:id="@+id/call_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="#E8FFFFFF"
+                android:textSize="13sp"
+                tools:text="Соединение…" />
+
+            <ProgressBar
+                android:id="@+id/call_progress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:indeterminate="true"
+                android:indeterminateTint="@android:color/white"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/call_security"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="#E8FFFFFF"
+                android:textSize="12sp"
+                tools:text="Код безопасности: 123-456" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Нижняя панель: mute, hangup -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="20dp"
+            android:paddingBottom="32dp">
+
+            <ImageButton
+                android:id="@+id/btn_mute"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="24dp"
+                android:background="@drawable/bg_call_action_button"
+                android:src="@drawable/ic_mic_on"
+                android:contentDescription="@string/mic_mute"
+                android:padding="14dp"
+                android:scaleType="centerInside"
+                android:tag="unmuted" />
+
+            <ImageButton
+                android:id="@+id/btn_hangup"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_call_button_red"
+                android:src="@drawable/ic_call_end"
+                android:contentDescription="@string/end_call"
+                android:padding="18dp"
+                android:scaleType="centerInside" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

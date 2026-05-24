@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_call_screen_gradient"
+    android:orientation="vertical">
+
+    <!-- Зелёный header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_call_header"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:paddingTop="24dp">
+
+        <TextView
+            android:id="@+id/call_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:text="EverLime Support" />
+
+        <TextView
+            android:id="@+id/call_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="#E8FFFFFF"
+            android:textSize="14sp"
+            tools:text="Соединение…" />
+
+        <ProgressBar
+            android:id="@+id/call_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@android:color/white"
+            android:visibility="visible" />
+
+        <TextView
+            android:id="@+id/call_security"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#E8FFFFFF"
+            android:textSize="13sp"
+            tools:text="Код безопасности: 123-456" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Нижняя панель: mute, hangup -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="24dp"
+        android:paddingBottom="32dp">
+
+        <ImageButton
+            android:id="@+id/btn_mute"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_call_action_button"
+            android:src="@drawable/ic_mic_on"
+            android:contentDescription="@string/mic_mute"
+            android:padding="14dp"
+            android:scaleType="centerInside" />
+
+        <ImageButton
+            android:id="@+id/btn_hangup"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_call_button_red"
+            android:src="@drawable/ic_call_end"
+            android:contentDescription="@string/end_call"
+            android:padding="18dp"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+</LinearLayout>

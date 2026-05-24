@@ -1,0 +1,298 @@
+<resources>
+    <string name="app_name">EverLime</string>
+
+    <!-- Вход (по телефону) -->
+    <string name="login_title">Вход</string>
+    <string name="phone_hint">Номер телефона</string>
+    <string name="sms_code_hint">Код из SMS</string>
+    <string name="email_code_hint">Код из Email</string>
+    <string name="send_code">Отправить код</string>
+    <string name="send_email_code">Отправить код на почту</string>
+    <string name="sms_code_sent">Код отправлен по SMS</string>
+    <string name="email_code_sent">Код отправлен на почту</string>
+    <string name="login_button">Войти</string>
+    <string name="go_to_register">Нет аккаунта? Продолжить</string>
+
+    <!-- Подсказки (пока используются в activity_regestr.xml) -->
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Пароль</string>
+
+    <!-- Регистрация -->
+    <string name="register_title">Регистрация</string>
+    <string name="confirm_password_hint">Подтвердите пароль</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="go_to_login">Уже есть аккаунт? Войти</string>
+
+    <!-- Сообщения -->
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_invalid_email">Введите корректный email</string>
+    <string name="error_short_password">Пароль должен быть минимум 6 символов</string>
+    <string name="error_password_mismatch">Пароли не совпадают</string>
+    <string name="error_phone_invalid">Введите корректный номер телефона</string>
+    <string name="error_code_empty">Введите код</string>
+    <string name="code_sent_to_email">Код отправлен на %1$s</string>
+    <string name="error_account_not_found">Такого аккаунта не существует</string>
+    <string name="error_email_provider">Отправка email не настроена</string>
+    <string name="error_email_send_failed">Не удалось отправить письмо</string>
+    <string name="error_phone_billing">Для входа по телефону нужно включить биллинг в проекте Firebase.</string>
+    <string name="error_invalid_code">Неверный или истёкший код</string>
+    <string name="error_sms_failed">Не удалось отправить SMS</string>
+    <string name="error_login_failed">Ошибка входа. Проверьте email и пароль</string>
+    <string name="error_register_failed">Ошибка регистрации</string>
+    <string name="logout">Выйти</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">Профиль</string>
+    <string name="username_hint">Никнейм</string>
+    <string name="nickname_hint">Имя пользователя</string>
+    <string name="username_hint_required">Никнейм *</string>
+    <string name="nickname_hint_required">Имя пользователя *</string>
+    <string name="about_hint">О себе</string>
+    <string name="birth_date_hint">Дата рождения (ДД.ММ.ГГГГ)</string>
+    <string name="birth_date_label">Дата рождения</string>
+    <string name="birth_year_hint">Год рождения</string>
+    <string name="error_birth_date">Введите дату в формате ДД.ММ.ГГГГ</string>
+    <string name="error_birth_year">Введите корректный год</string>
+    <string name="privacy_show_phone">Показывать номер телефона</string>
+    <string name="privacy_show_username">Показывать имя пользователя</string>
+    <string name="privacy_show_about">Показывать «О себе»</string>
+    <string name="privacy_show_birth_year">Показывать дату рождения</string>
+    <string name="error_username_taken">Это имя пользователя уже занято</string>
+    <string name="error_username_length">Имя пользователя должно быть не менее 4 символов</string>
+    <string name="error_username_english">Имя пользователя должно содержать только английские буквы</string>
+    <string name="save_profile">Сохранить</string>
+    <string name="continue_text">Продолжить</string>
+    <string name="avatar">Аватар</string>
+    <string name="change_avatar">Выбрать фото</string>
+    <string name="profile_saved">Профиль сохранён</string>
+
+    <!-- Привязка почты -->
+    <string name="bind_email">Привязать почту</string>
+    <string name="email_not_linked">Почта не привязана</string>
+    <string name="email_verified">Почта подтверждена</string>
+    <string name="email_not_verified">Почта не подтверждена</string>
+    <string name="error_email_taken">Этот email уже используется</string>
+    <string name="email_verify_title">Подтверждение почты</string>
+    <string name="email_verify_description">Введите код из письма, отправленного на %1$s</string>
+    <string name="email_linked_success">Почта успешно привязана</string>
+    <string name="optional_email_title">Привязка почты</string>
+    <string name="optional_email_description">Привяжите почту (необязательно)</string>
+    <string name="optional_email_hint">При входе код будет приходить на почту вместо SMS. Можно пропустить.</string>
+    <string name="optional_email_warning">⚠ Без привязки почты вы рискуете потерять аккаунт</string>
+    <string name="skip">Пропустить</string>
+
+    <!-- Чаты -->
+    <string name="chats_title">Чаты</string>
+    <string name="search_users">Поиск пользователей</string>
+    <string name="search_hint">Поиск</string>
+    <string name="no_chats">Нет чатов</string>
+    <string name="no_users">Пользователи не найдены</string>
+    <string name="type_message">Введите сообщение…</string>
+    <string name="send">Отправить</string>
+    <string name="language">Язык</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings">Настройки</string>
+    <string name="back">Назад</string>
+    <string name="copy">Скопировать</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+    <string name="edit_message">Изменить сообщение</string>
+    <string name="message_copied">Сообщение скопировано</string>
+    <string name="delete_message">Удалить сообщение</string>
+    <string name="delete_for_me">Удалить только у меня</string>
+    <string name="delete_for_everyone">Удалить у всех</string>
+    <string name="message_deleted">Сообщение удалено</string>
+    <string name="can_only_delete_own">Вы можете удалять только свои сообщения</string>
+    <string name="voice_message">Голосовое сообщение</string>
+    <string name="recording">Запись…</string>
+    <string name="voice_msg_duration">%1$d сек</string>
+    <string name="hold_to_record">Удерживайте для записи</string>
+    <string name="release_to_send">Отпустите для отправки</string>
+    <string name="record_permission_denied">Нужен доступ к микрофону для голосовых сообщений</string>
+    <string name="status_online">В сети</string>
+    <string name="status_offline">Не в сети</string>
+    <string name="status_typing">Печатает</string>
+    <string name="deleted_account">Удалённый аккаунт</string>
+    <string name="cannot_write_deleted">Писать нельзя — аккаунт удалён</string>
+    <string name="delete_chat">Удалить чат</string>
+    <string name="delete_chat_confirm">Удалить этот чат?</string>
+    <string name="delete_account">Удалить аккаунт</string>
+    <string name="delete_account_confirm">Удалить аккаунт навсегда? Это нельзя отменить.</string>
+    <string name="chat_options">Действия с чатом</string>
+    <string name="pin_chat">Закрепить чат</string>
+    <string name="unpin_chat">Открепить чат</string>
+    <string name="clear_chat">Очистить переписку</string>
+    <string name="clear_chat_confirm">Удалить все сообщения в этом чате?</string>
+    <string name="mention_user_not_found">Пользователь с таким именем не существует</string>
+
+    <!-- Звонки -->
+    <string name="call">Позвонить</string>
+    <string name="voice_call">Голосовой</string>
+    <string name="video_call">Видео</string>
+    <string name="incoming_call">Входящий звонок</string>
+    <string name="accept">Принять</string>
+    <string name="decline">Отклонить</string>
+    <string name="end_call">Завершить</string>
+    <string name="call_calling">Вызов…</string>
+    <string name="call_connecting">Соединение…</string>
+    <string name="call_ringing">Ожидание ответа…</string>
+    <string name="call_connected">Разговор</string>
+    <string name="call_start_failed">Не удалось начать звонок: %1$s</string>
+
+    <!-- FAB и сообщества -->
+    <string name="fab_compose">Новый чат</string>
+    <string name="fab_create_group">Создать группу</string>
+    <string name="fab_create_channel">Создать канал</string>
+    <string name="fab_join_invite">Вступить по коду</string>
+    <string name="join_by_invite">Вступить в группу или канал</string>
+    <string name="join_by_invite_hint">Введите код приглашения от администратора группы или канала.</string>
+    <string name="invite_code_hint">Введите код приглашения</string>
+    <string name="join_community">Вступить</string>
+    <string name="joined_community">Вы вступили</string>
+    <string name="invite_not_found">Код приглашения не найден</string>
+    <string name="join_failed">Не удалось вступить</string>
+    <string name="invite_link_title">Приглашение</string>
+    <string name="copy_invite">Скопировать код</string>
+    <string name="new_invite_link">Новый код</string>
+    <string name="invite_copied">Код скопирован</string>
+    <string name="invite_regenerated">Создан новый код</string>
+    <string name="option_group_info">Информация о группе / канале</string>
+    <string name="video_note_too_short">Держите чуть дольше (минимум 1 секунда)</string>
+    <string name="community_name_hint">Название</string>
+    <string name="channel_description_hint">Описание (необязательно)</string>
+    <string name="group_members_hint">На следующем шаге можно добавить друзей из ваших чатов.</string>
+    <string name="community_continue">Продолжить</string>
+    <string name="community_create">Создать</string>
+    <string name="pick_members_title">Добавить участников</string>
+    <string name="pick_subscribers_title">Пригласить подписчиков</string>
+    <string name="selected_members_count">Выбрано: %1$d</string>
+    <string name="no_contacts_for_group">Сначала начните личный чат, чтобы добавить друзей в группу.</string>
+    <string name="community_created">Создано</string>
+    <string name="community_create_failed">Не удалось создать</string>
+    <string name="community_name_required">Введите название</string>
+    <string name="members_list_title">Участники</string>
+    <string name="add_members">Добавить участников</string>
+    <string name="leave_community">Покинуть</string>
+    <string name="group_info">Информация о группе</string>
+    <string name="channel_info">Информация о канале</string>
+    <string name="channel_read_only">Публиковать могут только админы канала</string>
+    <string name="members_count">%1$d участников</string>
+    <string name="subscribers_count">%1$d подписчиков</string>
+    <string name="you_label">Вы</string>
+    <string name="chat_type_group">Группа</string>
+    <string name="chat_type_channel">Канал</string>
+    <string name="edit_community_name">Изменить название</string>
+    <string name="edit_chat_wallpaper">Фон чата</string>
+    <string name="search_members_hint">Поиск участников</string>
+    <string name="role_owner">Владелец</string>
+    <string name="role_admin">Админ</string>
+    <string name="role_member">Участник</string>
+    <string name="role_subscriber">Подписчик</string>
+    <string name="wallpaper_saved">Фон обновлён</string>
+    <string name="name_saved">Название обновлено</string>
+    <string name="edit_name_dialog_title">Название</string>
+    <string name="pick_wallpaper_title">Выберите фон</string>
+    <string name="only_admin_can_edit">Изменять настройки может только владелец</string>
+    <string name="video_note">Видеосообщение</string>
+    <string name="video_note_record">Удерживайте для записи кружка</string>
+    <string name="pin_message">Закрепить</string>
+    <string name="unpin_message">Открепить</string>
+    <string name="message_pinned">Сообщение закреплено</string>
+    <string name="play">Воспроизвести</string>
+    <string name="edit_description">Изменить описание</string>
+    <string name="mute_notifications">Отключить уведомления</string>
+    <string name="unmute_notifications">Включить уведомления</string>
+    <string name="group_permissions">Права группы</string>
+    <string name="perm_members_can_invite">Участники могут приглашать</string>
+    <string name="promote_admin">Назначить админом</string>
+    <string name="demote_admin">Снять админа</string>
+    <string name="remove_member">Исключить</string>
+    <string name="member_removed">Участник исключён</string>
+    <string name="security_code_format">Код безопасности: %1$s</string>
+    <string name="mic_mute">Выключить микрофон</string>
+    <string name="mic_unmute">Включить микрофон</string>
+    <string name="camera_flip">Поворот камеры</string>
+
+    <!-- Действия с сообщениями -->
+    <string name="cancel">Отмена</string>
+    <string name="reply">Ответить</string>
+    <string name="forward">Переслать</string>
+    <string name="copy_text">Скопировать текст</string>
+    <string name="select">Выделить</string>
+
+    <!-- Баланс -->
+    <string name="balance_label">Баланс</string>
+    <string name="currency_emerald">Emerald</string>
+    <string name="emerald_purchase_title">Купить Emerald</string>
+    <string name="emerald_pack_100">100 Emerald</string>
+    <string name="emerald_pack_500">500 Emerald</string>
+    <string name="emerald_pack_1000">1000 Emerald</string>
+    <string name="emerald_purchase_verify_failed">Не удалось подтвердить покупку. Настройте сервер (Google Play) или попробуйте снова.</string>
+    <string name="emerald_purchase_success">Emerald зачислены</string>
+    <string name="emerald_choose_payment">Способ оплаты</string>
+    <string name="emerald_pay_google_play">Google Play</string>
+    <string name="emerald_pay_card">Банковская карта (ЮKassa, РФ)</string>
+    <string name="emerald_card_pay_error">Не удалось открыть оплату. Проверьте прокси, ключи ЮKassa и HTTPS (PUBLIC_BASE_URL) на сервере.</string>
+
+    <!-- Промокоды -->
+    <string name="promo_title">Промокод</string>
+    <string name="promo_hint">Введите код</string>
+    <string name="promo_redeem">Применить</string>
+    <string name="promo_success">+%1$d Emerald начислено</string>
+    <string name="promo_empty">Введите промокод</string>
+    <string name="promo_need_proxy">Промокоды работают через сервер EverLime (задайте PROXY_BASE_URL).</string>
+    <string name="promo_err_generic">Не удалось применить промокод</string>
+    <string name="promo_err_invalid">Неверный или недействительный промокод</string>
+    <string name="promo_err_already_used">Вы уже активировали этот промокод</string>
+    <string name="promo_err_exhausted">Лимит активаций этого промокода исчерпан</string>
+    <string name="promo_err_inactive">Этот промокод отключён</string>
+
+    <!-- Рамка аватара -->
+    <string name="avatar_ring_title">Рамка аватара</string>
+    <string name="avatar_ring_hint">Выберите цвет рамки. Новый цвет — 5 Emerald; уже купленный не списывается повторно. Покупки проверяются на сервере.</string>
+    <string name="avatar_ring_choose">Выбрать цвет</string>
+    <string name="avatar_ring_owned">куплено</string>
+    <string name="avatar_ring_active">активно</string>
+    <string name="avatar_ring_buy">Купить за %1$d Emerald</string>
+    <string name="avatar_ring_select">Применить</string>
+    <string name="avatar_ring_already_active">Этот цвет уже выбран</string>
+    <string name="avatar_ring_purchased">Цвет разблокирован</string>
+    <string name="avatar_ring_equipped">Рамка обновлена</string>
+    <string name="avatar_ring_need_proxy">Покупка рамок доступна при работе через сервер EverLime (PROXY_BASE_URL). Проверьте прокси или подключитесь с VPN.</string>
+    <string name="avatar_ring_insufficient_emeralds">Недостаточно Emerald</string>
+    <string name="avatar_ring_not_owned">Этот цвет ещё не куплен</string>
+    <string name="nickname_color_title">Цвет отображаемого имени</string>
+    <string name="nickname_color_hint">Цвет ника в чатах, поиске и профилях. Новый цвет — 5 Emerald; уже купленный можно переключать без оплаты. Отдельно от рамки аватара.</string>
+    <string name="nickname_color_choose">Выбрать цвет имени</string>
+    <string name="nickname_color_purchased">Цвет имени разблокирован</string>
+    <string name="nickname_color_equipped">Цвет имени обновлён</string>
+    <string name="cosmetics_server_failed">Не удалось связаться с сервером EverLime. Покупка и применение цвета идут через прокси — проверьте интернет, адрес (PROXY_BASE_URL) и секрет API, затем повторите.</string>
+
+    <!-- Тема -->
+    <string name="theme_dark">Тема</string>
+    <string name="theme_dark_hint">Тёмная тема</string>
+    <string name="theme_accent_title">Цвет акцента</string>
+    <string name="theme_accent_hint">Переключатели, панель навигации и фон приложения</string>
+    <string name="theme_accent_lime">Лайм</string>
+    <string name="theme_accent_ocean">Океан</string>
+    <string name="theme_accent_sunset">Закат</string>
+    <string name="theme_accent_violet">Фиолет</string>
+    <string name="theme_accent_rose">Роза</string>
+    <string name="change_community_avatar">Сменить фото</string>
+    <string name="remove_community_avatar">Удалить фото</string>
+    <string name="community_avatar_uploading">Загрузка фото…</string>
+    <string name="community_avatar_saved">Фото обновлено</string>
+    <string name="community_avatar_failed">Не удалось загрузить фото</string>
+    <string name="cosmetics_user_not_found">Профиль не синхронизирован с сервером. Перезайдите в приложение.</string>
+
+    <!-- Приватность -->
+    <string name="privacy_settings">Настройки приватности</string>
+    
+    <!-- Ошибки -->
+    <string name="error_loading_chats">Не удалось загрузить чаты</string>
+    <string name="error_loading_messages">Не удалось загрузить сообщения</string>
+    <string name="error_proxy_server">Сервер EverLime не отвечает. Проверьте, что прокси запущен на VPS, порт открыт, а в приложении верный PROXY_BASE_URL и секрет.</string>
+    <string name="error_network">Нет связи. Проверьте интернет или попробуйте VPN</string>
+    <string name="error_unknown">Произошла неизвестная ошибка</string>
+</resources>

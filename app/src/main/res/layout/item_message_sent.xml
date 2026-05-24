@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="@drawable/bg_message_sent"
+        android:padding="10dp"
+        android:orientation="vertical"
+        android:maxWidth="280dp">
+
+        <TextView
+            android:id="@+id/msg_sender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            android:textColor="@color/lime_primary_dark"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/msg_reply_preview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_input_lime"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:padding="6dp"
+            android:textColor="@color/lime_primary_dark"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/msg_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/message_text_primary"
+            android:textSize="15sp"
+            android:autoLink="web"
+            android:linksClickable="true" />
+
+        <include layout="@layout/include_video_note" />
+
+        <ImageView
+            android:id="@+id/msg_attachment_image"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="4dp"
+            android:visibility="gone"
+            android:contentDescription="@string/attach_photo"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true" />
+
+        <LinearLayout
+            android:id="@+id/msg_attachment_file"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:layout_marginTop="4dp"
+            android:padding="8dp"
+            android:background="@drawable/bg_input_lime">
+
+            <ImageView
+                android:id="@+id/msg_attachment_file_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_attach_file"
+                app:tint="@color/lime_primary_dark" />
+            <TextView
+                android:id="@+id/msg_attachment_file_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:maxWidth="200dp"
+                android:ellipsize="middle"
+                android:singleLine="true"
+                android:textColor="@color/message_text_primary"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/voice_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:padding="8dp"
+            android:layout_marginTop="4dp">
+
+            <ImageButton
+                android:id="@+id/btn_play_voice"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/voice_message"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/ic_play_voice_round" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <SeekBar
+                    android:id="@+id/voice_seek"
+                    android:layout_width="180dp"
+                    android:layout_height="wrap_content"
+                    android:max="100"
+                    android:progress="0"
+                    android:splitTrack="false"
+                    android:progressTint="@color/lime_primary"
+                    android:thumbTint="@color/lime_primary" />
+
+                <TextView
+                    android:id="@+id/voice_duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/message_text_secondary"
+                    android:textSize="11sp"
+                    android:fontFamily="monospace" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_gravity="end"
+            android:layout_marginTop="2dp">
+
+            <FrameLayout
+                android:id="@+id/status_container"
+                android:layout_width="18dp"
+                android:layout_height="12dp"
+                android:layout_marginEnd="4dp">
+
+                <ImageView
+                    android:id="@+id/status_tick_1"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_gravity="center_vertical|end"
+                    android:contentDescription="@string/send"
+                    app:srcCompat="@drawable/ic_check_single" />
+
+                <ImageView
+                    android:id="@+id/status_tick_2"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_gravity="center_vertical|start"
+                    android:visibility="gone"
+                    android:contentDescription="@string/send"
+                    app:srcCompat="@drawable/ic_check_single" />
+            </FrameLayout>
+
+            <ImageView
+                android:id="@+id/edited_icon"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="3dp"
+                android:visibility="gone"
+                android:contentDescription="@string/edit"
+                app:srcCompat="@android:drawable/ic_menu_edit"
+                app:tint="@color/message_text_secondary" />
+
+            <TextView
+                android:id="@+id/msg_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/message_text_secondary"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

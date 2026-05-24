@@ -1,0 +1,9 @@
+# Только для вас локально — НЕ коммитить (файл в .gitignore).
+# Скопируйте в private.properties
+
+# Email-коды (Resend)
+RESEND_API_KEY=
+
+# WebRTC-звонки (Metered.ca)
+METERED_TURN_USER=
+METERED_TURN_CREDENTIAL=

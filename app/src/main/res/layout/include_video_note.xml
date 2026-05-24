@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/video_note_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:visibility="gone">
+
+    <everlimetests.ru.CircleClipLayout
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:background="#22000000">
+
+        <ImageView
+            android:id="@+id/video_note_thumb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/video_note"
+            android:scaleType="centerCrop" />
+
+        <VideoView
+            android:id="@+id/video_note_player"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <ImageButton
+            android:id="@+id/btn_play_video_note"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_send_circle"
+            android:contentDescription="@string/play"
+            android:padding="14dp"
+            android:src="@drawable/ic_play_voice_round"
+            app:tint="@android:color/white" />
+    </everlimetests.ru.CircleClipLayout>
+
+    <TextView
+        android:id="@+id/video_note_duration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="8dp"
+        android:background="#99000000"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:textColor="@android:color/white"
+        android:textSize="11sp" />
+</FrameLayout>

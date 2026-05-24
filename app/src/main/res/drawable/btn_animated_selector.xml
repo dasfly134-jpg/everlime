@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/pressed"
+        android:state_pressed="true">
+        <objectAnimator
+            android:duration="100"
+            android:propertyName="alpha"
+            android:valueTo="0.7"
+            android:valueType="floatType" />
+    </item>
+    <item android:id="@+id/default_state">
+        <objectAnimator
+            android:duration="100"
+            android:propertyName="alpha"
+            android:valueTo="1.0"
+            android:valueType="floatType" />
+    </item>
+</animated-selector>

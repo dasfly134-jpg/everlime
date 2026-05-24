@@ -1,0 +1,306 @@
+<resources>
+    <string name="app_name">EverLime</string>
+
+    <!-- Login (phone auth) -->
+    <string name="login_title">Sign in</string>
+    <string name="phone_hint">Phone number</string>
+    <string name="sms_code_hint">SMS code</string>
+    <string name="email_code_hint">Email code</string>
+    <string name="send_code">Send code</string>
+    <string name="send_email_code">Send code to email</string>
+    <string name="sms_code_sent">Code sent via SMS</string>
+    <string name="email_code_sent">Code sent to email</string>
+    <string name="login_button">Sign in</string>
+    <string name="go_to_register">No account? Continue</string>
+
+    <!-- Legacy hints (still used in activity_regestr.xml) -->
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+
+    <!-- Register -->
+    <string name="register_title">Registration</string>
+    <string name="confirm_password_hint">Confirm password</string>
+    <string name="register_button">Register</string>
+    <string name="go_to_login">Already have an account? Sign in</string>
+
+    <!-- Messages -->
+    <string name="error_empty_fields">Fill in all fields</string>
+    <string name="error_invalid_email">Enter valid email</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_phone_invalid">Enter a valid phone number</string>
+    <string name="error_code_empty">Enter the code</string>
+    <string name="code_sent_to_email">Code sent to %1$s</string>
+    <string name="error_account_not_found">No account with this phone number</string>
+    <string name="error_email_provider">Email sending is not configured</string>
+    <string name="error_email_send_failed">Failed to send email</string>
+    <string name="error_phone_billing">Phone auth requires billing to be enabled in Firebase project.</string>
+    <string name="error_invalid_code">Invalid or expired code</string>
+    <string name="error_sms_failed">Failed to send SMS</string>
+    <string name="error_login_failed">Login failed. Check email and password</string>
+    <string name="error_register_failed">Registration failed</string>
+    <string name="logout">Log out</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="username_hint">Имя пользователя</string>
+    <string name="nickname_hint">Username</string>
+    <string name="username_hint_required">Nickname *</string>
+    <string name="nickname_hint_required">Username *</string>
+    <string name="about_hint">About</string>
+    <string name="birth_date_hint">Birth date (DD.MM.YYYY)</string>
+    <string name="birth_date_label">Birth date</string>
+    <string name="birth_year_hint">Birth year</string>
+    <string name="error_birth_date">Enter date as DD.MM.YYYY</string>
+    <string name="error_birth_year">Enter a valid year</string>
+    <string name="privacy_show_phone">Show phone number</string>
+    <string name="privacy_show_username">Show username</string>
+    <string name="privacy_show_about">Show about text</string>
+    <string name="privacy_show_birth_year">Show birth date</string>
+    <string name="error_username_taken">This username is already taken</string>
+    <string name="error_username_length">Username must be at least 4 characters</string>
+    <string name="error_username_english">Username must contain only English letters</string>
+    <string name="save_profile">Save</string>
+    <string name="continue_text">Continue</string>
+    <string name="avatar">Avatar</string>
+    <string name="change_avatar">Choose photo</string>
+    <string name="profile_saved">Profile saved</string>
+
+    <!-- Email binding -->
+    <string name="bind_email">Link email</string>
+    <string name="email_not_linked">Email not linked</string>
+    <string name="email_verified">Email verified</string>
+    <string name="email_not_verified">Email not verified</string>
+    <string name="error_email_taken">This email is already in use</string>
+    <string name="email_verify_title">Email verification</string>
+    <string name="email_verify_description">Enter the code from the email sent to %1$s</string>
+    <string name="email_linked_success">Email linked successfully</string>
+    <string name="optional_email_title">Link email</string>
+    <string name="optional_email_description">Link email (optional)</string>
+    <string name="optional_email_hint">Login codes will be sent to email instead of SMS. You can skip.</string>
+    <string name="optional_email_warning">⚠ Without linking email you risk losing your account</string>
+    <string name="skip">Skip</string>
+
+    <!-- Chats -->
+    <string name="chats_title">Chats</string>
+    <string name="search_users">Search users</string>
+    <string name="search_hint">Search</string>
+    <string name="no_chats">No chats yet</string>
+    <string name="no_users">No users found</string>
+    <string name="type_message">Type a message…</string>
+    <string name="send">Send</string>
+    <string name="language">Language</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="copy">Copy</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="edit_message">Edit message</string>
+    <string name="message_copied">Message copied</string>
+    <string name="delete_message">Delete message</string>
+    <string name="delete_for_me">Delete for me</string>
+    <string name="delete_for_everyone">Delete for everyone</string>
+    <string name="message_deleted">Message deleted</string>
+    <string name="can_only_delete_own">You can only delete your own messages</string>
+    <string name="voice_message">Voice message</string>
+    <string name="recording">Recording…</string>
+    <string name="voice_msg_duration">%1$d sec</string>
+    <string name="hold_to_record">Hold to record</string>
+    <string name="release_to_send">Release to send</string>
+    <string name="record_permission_denied">Microphone permission needed for voice messages</string>
+    <string name="attach">Attach file</string>
+    <string name="attach_photo">Photo</string>
+    <string name="attach_video">Video</string>
+    <string name="attach_file">File</string>
+    <string name="attachment_uploading">Uploading…</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="open_with">Open with</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_typing">Typing</string>
+    <string name="deleted_account">Deleted account</string>
+    <string name="cannot_write_deleted">Cannot write to deleted account</string>
+    <string name="delete_chat">Delete chat</string>
+    <string name="delete_chat_confirm">Delete this chat?</string>
+    <string name="delete_account">Delete account</string>
+    <string name="delete_account_confirm">Permanently delete your account? This cannot be undone.</string>
+    <string name="chat_options">Chat options</string>
+    <string name="pin_chat">Pin chat</string>
+    <string name="unpin_chat">Unpin chat</string>
+    <string name="clear_chat">Clear chat</string>
+    <string name="clear_chat_confirm">Clear all messages in this chat?</string>
+    <string name="mention_user_not_found">User with this username does not exist</string>
+
+    <!-- Calls -->
+    <string name="call">Call</string>
+    <string name="voice_call">Voice call</string>
+    <string name="video_call">Video call</string>
+    <string name="incoming_call">Incoming call</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="end_call">End call</string>
+    <string name="call_calling">Calling…</string>
+    <string name="call_connecting">Connecting…</string>
+    <string name="call_ringing">Waiting for answer…</string>
+    <string name="call_connected">Connected</string>
+    <string name="call_start_failed">Could not start the call: %1$s</string>
+
+    <!-- FAB & communities -->
+    <string name="fab_compose">New chat</string>
+    <string name="fab_create_group">New group</string>
+    <string name="fab_create_channel">New channel</string>
+    <string name="fab_join_invite">Join by invite</string>
+    <string name="join_by_invite">Join group or channel</string>
+    <string name="join_by_invite_hint">Enter the invite code from the group or channel admin.</string>
+    <string name="invite_code_hint">Enter invite code</string>
+    <string name="join_community">Join</string>
+    <string name="joined_community">You joined</string>
+    <string name="invite_not_found">Invite code not found</string>
+    <string name="join_failed">Could not join</string>
+    <string name="invite_link_title">Invite link</string>
+    <string name="copy_invite">Copy code</string>
+    <string name="new_invite_link">New code</string>
+    <string name="invite_copied">Invite code copied</string>
+    <string name="invite_regenerated">New invite code created</string>
+    <string name="option_group_info">Group / channel info</string>
+    <string name="video_note_too_short">Hold a little longer (at least 1 second)</string>
+    <string name="community_name_hint">Name</string>
+    <string name="channel_description_hint">Description (optional)</string>
+    <string name="group_members_hint">On the next step you can add friends from your chats.</string>
+    <string name="community_continue">Continue</string>
+    <string name="community_create">Create</string>
+    <string name="pick_members_title">Add members</string>
+    <string name="pick_subscribers_title">Invite subscribers</string>
+    <string name="selected_members_count">Selected: %1$d</string>
+    <string name="no_contacts_for_group">Start a private chat first to add friends to a group.</string>
+    <string name="community_created">Created</string>
+    <string name="community_create_failed">Could not create</string>
+    <string name="community_name_required">Enter a name</string>
+    <string name="members_list_title">Members</string>
+    <string name="add_members">Add members</string>
+    <string name="leave_community">Leave</string>
+    <string name="group_info">Group info</string>
+    <string name="channel_info">Channel info</string>
+    <string name="channel_read_only">Only channel admins can post</string>
+    <string name="members_count">%1$d members</string>
+    <string name="subscribers_count">%1$d subscribers</string>
+    <string name="you_label">You</string>
+    <string name="chat_type_group">Group</string>
+    <string name="chat_type_channel">Channel</string>
+    <string name="edit_community_name">Edit name</string>
+    <string name="edit_chat_wallpaper">Chat background</string>
+    <string name="search_members_hint">Search members</string>
+    <string name="role_owner">Owner</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_member">Member</string>
+    <string name="role_subscriber">Subscriber</string>
+    <string name="wallpaper_saved">Background updated</string>
+    <string name="name_saved">Name updated</string>
+    <string name="edit_name_dialog_title">Chat name</string>
+    <string name="pick_wallpaper_title">Choose background</string>
+    <string name="only_admin_can_edit">Only the owner can change settings</string>
+    <string name="video_note">Video message</string>
+    <string name="video_note_record">Hold to record video note</string>
+    <string name="pin_message">Pin message</string>
+    <string name="unpin_message">Unpin</string>
+    <string name="message_pinned">Pinned message</string>
+    <string name="play">Play</string>
+    <string name="edit_description">Edit description</string>
+    <string name="mute_notifications">Mute notifications</string>
+    <string name="unmute_notifications">Unmute notifications</string>
+    <string name="group_permissions">Group permissions</string>
+    <string name="perm_members_can_invite">Members can invite others</string>
+    <string name="promote_admin">Make admin</string>
+    <string name="demote_admin">Remove admin</string>
+    <string name="remove_member">Remove from group</string>
+    <string name="member_removed">Member removed</string>
+    <string name="security_code_format">Security code: %1$s</string>
+    <string name="mic_mute">Mute microphone</string>
+    <string name="mic_unmute">Unmute microphone</string>
+    <string name="camera_flip">Switch camera</string>
+
+    <!-- Message actions -->
+    <string name="cancel">Cancel</string>
+    <string name="reply">Reply</string>
+    <string name="forward">Forward</string>
+    <string name="copy_text">Copy text</string>
+    <string name="select">Select</string>
+
+    <!-- Balance -->
+    <string name="balance_label">Balance</string>
+    <string name="currency_emerald">Emerald</string>
+    <string name="emerald_purchase_title">Buy Emerald</string>
+    <string name="emerald_pack_100">100 Emerald</string>
+    <string name="emerald_pack_500">500 Emerald</string>
+    <string name="emerald_pack_1000">1000 Emerald</string>
+    <string name="emerald_purchase_verify_failed">Could not confirm purchase. Configure the server (Google Play) or try again.</string>
+    <string name="emerald_purchase_success">Emerald credited</string>
+    <string name="emerald_choose_payment">Payment method</string>
+    <string name="emerald_pay_google_play">Google Play</string>
+    <string name="emerald_pay_card">Bank card (YooKassa, RU)</string>
+    <string name="emerald_card_pay_error">Could not open payment. Check proxy, YooKassa keys, and HTTPS PUBLIC_BASE_URL on the server.</string>
+
+    <!-- Promo codes -->
+    <string name="promo_title">Promo code</string>
+    <string name="promo_hint">Enter code</string>
+    <string name="promo_redeem">Apply</string>
+    <string name="promo_success">+%1$d Emerald credited</string>
+    <string name="promo_empty">Enter a promo code</string>
+    <string name="promo_need_proxy">Promo codes work through the EverLime server (set PROXY_BASE_URL).</string>
+    <string name="promo_err_generic">Could not apply promo code</string>
+    <string name="promo_err_invalid">Invalid or expired promo code</string>
+    <string name="promo_err_already_used">You have already used this promo code</string>
+    <string name="promo_err_exhausted">This promo code is no longer available</string>
+    <string name="promo_err_inactive">This promo is disabled</string>
+
+    <!-- Avatar ring (cosmetics) -->
+    <string name="avatar_ring_title">Avatar frame</string>
+    <string name="avatar_ring_hint">Choose a ring color. Each new color costs 5 Emerald; owned colors are not charged again. Purchases are verified on the server.</string>
+    <string name="avatar_ring_choose">Choose color</string>
+    <string name="avatar_ring_owned">owned</string>
+    <string name="avatar_ring_active">active</string>
+    <string name="avatar_ring_buy">Buy for %1$d Emerald</string>
+    <string name="avatar_ring_select">Use</string>
+    <string name="avatar_ring_already_active">This color is already active</string>
+    <string name="avatar_ring_purchased">Color unlocked</string>
+    <string name="avatar_ring_equipped">Frame updated</string>
+    <string name="avatar_ring_need_proxy">Buying frames requires the EverLime server (PROXY_BASE_URL). VPN is fine if your VPS is reachable; check PROXY_BASE_URL and that the proxy port is open.</string>
+    <string name="avatar_ring_insufficient_emeralds">Not enough Emerald</string>
+    <string name="avatar_ring_not_owned">You do not own this color yet</string>
+    <string name="nickname_color_title">Display name color</string>
+    <string name="nickname_color_hint">Choose a color for your display name (chats, search, profiles). Each new color costs 5 Emerald; already owned colors can be switched for free. Separate from the avatar frame.</string>
+    <string name="nickname_color_choose">Choose name color</string>
+    <string name="nickname_color_purchased">Name color unlocked</string>
+    <string name="nickname_color_equipped">Name color updated</string>
+    <string name="cosmetics_server_failed">Could not reach the EverLime server. Buying and applying colors require the proxy — check your connection, PROXY_BASE_URL, and API secret, then try again.</string>
+
+    <!-- Theme -->
+    <string name="theme_dark">Theme</string>
+    <string name="theme_dark_hint">Dark mode</string>
+    <string name="theme_accent_title">Accent color</string>
+    <string name="theme_accent_hint">Applies to switches, navigation bar, and backgrounds</string>
+    <string name="theme_accent_lime">Lime</string>
+    <string name="theme_accent_ocean">Ocean</string>
+    <string name="theme_accent_sunset">Sunset</string>
+    <string name="theme_accent_violet">Violet</string>
+    <string name="theme_accent_rose">Rose</string>
+    <string name="change_community_avatar">Change photo</string>
+    <string name="remove_community_avatar">Remove photo</string>
+    <string name="community_avatar_uploading">Uploading photo…</string>
+    <string name="community_avatar_saved">Photo updated</string>
+    <string name="community_avatar_failed">Could not upload photo</string>
+    <string name="cosmetics_user_not_found">Profile not synced with server. Reopen the app or log in again.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_settings">Privacy Settings</string>
+    
+    <!-- Errors -->
+    <string name="error_loading_chats">Failed to load chats</string>
+    <string name="error_loading_messages">Failed to load messages</string>
+    <string name="error_proxy_server">EverLime server is not responding. Check that the proxy is running on the VPS, port is open, and PROXY_BASE_URL in the app matches.</string>
+    <string name="error_network">No connection. Check internet or try VPN</string>
+    <string name="error_unknown">Unknown error occurred</string>
+</resources>

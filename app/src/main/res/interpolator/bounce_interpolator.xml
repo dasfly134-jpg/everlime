@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<interpolator xmlns:android="http://schemas.android.com/apk/res/android">
+    <pathInterpolator
+        android:controlX1="0.68"
+        android:controlY1="-0.55"
+        android:controlX2="0.265"
+        android:controlY2="1.55" />
+</interpolator>

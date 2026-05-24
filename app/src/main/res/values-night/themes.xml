@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Everlimetests" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lime_primary</item>
+        <item name="colorPrimaryDark">@color/lime_primary_dark</item>
+        <item name="colorAccent">@color/lime_accent</item>
+        <item name="android:windowBackground">@color/lime_light_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#1E1E1E</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Everlimetests" parent="Base.Theme.Everlimetests" />
+
+    <style name="Theme.Everlimetests.Main" parent="Theme.Everlimetests">
+        <item name="android:windowBackground">@color/header_bg</item>
+    </style>
+
+    <style name="Theme.Everlimetests.Chat" parent="Theme.Everlimetests">
+        <item name="android:windowSoftInputMode">adjustResize|stateHidden</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

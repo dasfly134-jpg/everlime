@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/recording_overlay"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_recording_overlay"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="12dp"
+    android:visibility="gone"
+    android:elevation="8dp">
+
+    <!-- Красный индикатор записи -->
+    <ImageView
+        android:id="@+id/recording_dot"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:src="@drawable/ic_recording_dot"
+        android:contentDescription="@string/recording" />
+
+    <!-- Таймер записи -->
+    <TextView
+        android:id="@+id/recording_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="00:00"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:fontFamily="monospace" />
+
+    <!-- Вейвформа -->
+    <everlimetests.ru.WaveformView
+        android:id="@+id/recording_waveform"
+        android:layout_width="120dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="16dp" />
+
+    <!-- Кнопка отмены -->
+    <ImageButton
+        android:id="@+id/btn_cancel_recording"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_cancel"
+        android:contentDescription="@string/delete"
+        app:tint="@color/white" />
+</LinearLayout>
